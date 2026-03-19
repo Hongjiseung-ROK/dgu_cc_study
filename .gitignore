@@ -1,0 +1,20 @@
+# API 키
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# 데이터 디렉토리
+data/
+outputs/
+
+# Claude Code
+CLAUDE.md
+
+# 구조 파일 (생성물)
+structure.vasp
